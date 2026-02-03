@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PRAXIS CONTINUA</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f9fc;
+      color: #222;
+    }
+
+    header {
+      background: linear-gradient(to right, #003f7d, #0077cc);
+      color: white;
+      text-align: center;
+      padding: 45px 20px;
+    }
+
+    header img {
+      width: 120px;
+      margin-bottom: 15px;
+    }
+
+    header h1 {
+      font-size: 42px;
+      margin: 10px 0;
+    }
+
+    header p {
+      font-size: 16px;
+      font-style: italic;
+      max-width: 750px;
+      margin: auto;
+    }
+
+    nav {
+      background: #002f5f;
+      padding: 12px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 15px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    h2 {
+      font-size: 32px;
+      color: #003f7d;
+    }
+
+    .intro {
+      max-width: 850px;
+      margin: auto;
+      font-size: 18px;
+    }
+
+    /* CURSOS */
+    .cursos {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 25px;
+      margin-top: 40px;
+    }
+
+    .card {
+      background: white;
+      width: 330px;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 0 12px rgba(0,0,0,0.12);
+      text-align: left;
+    }
+
+    .card h3 {
+      color: #0077cc;
+    }
+
+    .fecha {
+      font-weight: bold;
+      margin: 10px 0;
+      color: #003f7d;
+    }
+
+    .btn {
+      display: block;
+      margin-top: 12px;
+      padding: 10px;
+      text-align: center;
+      background: #0077cc;
+      color: white;
+      text-decoration: none;
+      border-radius: 10px;
+      font-weight: bold;
+    }
+
+    .btn:hover {
+      background: #005fa3;
+    }
+
+    .certificado {
+      background: #28a745;
+    }
+
+    .certificado:hover {
+      background: #1f7c34;
+    }
+
+    /* CALENDARIO */
+    table {
+      margin: auto;
+      border-collapse: collapse;
+      width: 90%;
+      max-width: 750px;
+      background: white;
+      box-shadow: 0 0 10px rgba(0,0,0,0.12);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    th, td {
+      padding: 15px;
+      border-bottom: 1px solid #ddd;
+    }
+
+    th {
+      background: #0077cc;
+      color: white;
+    }
+
+    /* WHATSAPP */
+    .whatsapp {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #25D366;
+      color: white;
+      padding: 15px 18px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: bold;
+      box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    }
+
+    footer {
+      background: #002244;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <img src="logo.png" alt="Praxis Continua">
+    <h1>PRAXIS CONTINUA</h1>
+    <p>En evolución constante. Cultivando el saber, impulsando el bienestar.</p>
+  </header>
+
+  <!-- NAV -->
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#cursos">Aula Virtual</a>
+    <a href="#calendario">Calendario</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <!-- INICIO -->
+  <section id="inicio">
+    <h2>Formación Académica en Ciencias de la Salud</h2>
+    <p class="intro">
+      Bienvenidos a <b>Praxis Continua</b>, una plataforma dedicada a la capacitación
+      médica continua con cursos actualizados y certificados descargables.
+    </p>
+  </section>
+
+  <!-- AULA VIRTUAL -->
+  <section id="cursos">
+    <h2>Aula Virtual - Cursos Disponibles</h2>
+
+    <div class="cursos">
+
+      <!-- Curso 1 -->
+      <div class="card">
+        <h3>Electrocardiograma</h3>
+        <p class="fecha">📅 Fecha: 09/09/2025</p>
+        <a class="btn" href="#">Ingresar al Aula</a>
+        <a class="btn certificado" href="certificados/ecg.pdf" download>
+          🎓 Descargar Certificado
+        </a>
+      </div>
+
+      <!-- Curso 2 -->
+      <div class="card">
+        <h3>Guías para Tratamiento de Diabetes</h3>
+        <p class="fecha">📅 Fecha: 22/12/2025</p>
+        <a class="btn" href="#">Ingresar al Aula</a>
+        <a class="btn certificado" href="certificados/diabetes.pdf" download>
+          🎓 Descargar Certificado
+        </a>
+      </div>
+
+      <!-- Curso 3 -->
+      <div class="card">
+        <h3>Actualización Tratamiento de Obesidad</h3>
+        <p class="fecha">📅 Fecha: 03/01/2026</p>
+        <a class="btn" href="#">Ingresar al Aula</a>
+        <a class="btn certificado" href="certificados/obesidad.pdf" download>
+          🎓 Descargar Certificado
+        </a>
+      </div>
+
+      <!-- Curso 4 -->
+      <div class="card">
+        <h3>Diagnóstico y Tratamiento del Hígado Graso</h3>
+        <p class="fecha">📅 Fecha: 12/01/2026</p>
+        <a class="btn" href="#">Ingresar al Aula</a>
+        <a class="btn certificado" href="certificados/higado-graso.pdf" download>
+          🎓 Descargar Certificado
+        </a>
+      </div>
+
+      <!-- Curso 5 -->
+      <div class="card">
+        <h3>Tratamiento de Helicobacter pylori</h3>
+        <p class="fecha">📅 Fecha: 25/01/2026</p>
+        <a class="btn" href="#">Ingresar al Aula</a>
+        <a class="btn certificado" href="certificados/helicobacter.pdf" download>
+          🎓 Descargar Certificado
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CALENDARIO -->
+  <section id="calendario">
+    <h2>Calendario Académico de Eventos</h2>
+
+    <table>
+      <tr>
+        <th>Curso</th>
+        <th>Fecha</th>
+ </tr>
+      <tr>
+        <td>Diagnostico,tratamiento y seguimiento de la ERC</td>
+        <td>08/04/2025</td>
+      </tr>
+      <tr>
+        <td>Electrocardiograma</td>
+        <td>09/09/2025</td>
+      </tr>
+      <tr>
+        <td>Tratamiento Diabetes</td>
+        <td>22/12/2025</td>
+      </tr>
+      <tr>
+        <td>Tratamiento Obesidad</td>
+        <td>03/01/2026</td>
+      </tr>
+      <tr>
+        <td>Hígado Graso</td>
+        <td>12/01/2026</td>
+      </tr>
+      <tr>
+        <td>Helicobacter pylori</td>
+        <td>25/01/2026</td>
+      </tr>
+    </table>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="inscripcion">
+  <h2>Inscripción a Cursos</h2>
+
+  <p class="intro">
+    Completa tus datos y genera tu certificado automáticamente.
+  </p>
+
+  <form onsubmit="generarCertificado(event)">
+    
+    <input type="text" id="nombre" placeholder="Nombre completo del alumno" required>
+
+    <select id="curso" required>
+      <option value="">Selecciona un curso</option>
+      <option>Electrocardiograma</option>
+      <option>Guías de Tratamiento de Diabetes</option>
+      <option>Tratamiento Actualizado de Obesidad</option>
+      <option>Hígado Graso</option>
+      <option>Helicobacter pylori</option>
+    </select>
+
+    <button type="submit">Generar Certificado</button>
+  </form>
+
+  <!-- CERTIFICADO -->
+  <div id="certificado" style="display:none; margin-top:40px; padding:30px; background:white; border-radius:15px; max-width:700px; margin:auto; box-shadow:0 0 10px rgba(0,0,0,0.2);">
+
+    <h2 style="color:#003f7d;">🎓 Certificado de Participación</h2>
+
+    <p>Se certifica que:</p>
+
+    <h1 id="cert-nombre" style="color:#0077cc;"></h1>
+
+    <p>Ha completado satisfactoriamente el curso:</p>
+
+    <h3 id="cert-curso"></h3>
+
+    <p><b>PRAXIS CONTINUA</b></p>
+    <p>En evolución constante. Cultivando el saber, impulsando el bienestar.</p>
+
+    <br>
+
+    <button onclick="window.print()">📄 Descargar / Imprimir Certificado</button>
+  </div>
+
+</section>
+
+    <h2>Contacto e Inscripción</h2>
+    <p class="intro">
+      Para inscribirte a nuestros cursos escribe directamente por WhatsApp.
+    </p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2023 PRAXIS CONTINUA - Educación Médica Continua
+  </footer>
+
+  <!-- BOTÓN WHATSAPP -->
+  <a class="whatsapp"
+     href="https://wa.me/59169891991"
+     target="_blank">
+    💬 WhatsApp Inscripción
+  </a>
+
+</body>
+<script>
+  function generarCertificado(event) {
+    event.preventDefault();
+
+    let nombre = document.getElementById("nombre").value;
+    let curso = document.getElementById("curso").value;
+
+    document.getElementById("cert-nombre").innerText = nombre;
+    document.getElementById("cert-curso").innerText = curso;
+
+    document.getElementById("certificado").style.display = "block";
+  }
+</script>
+</html>
